@@ -27,6 +27,17 @@ Transpose audio from any app (YouTube, Spotify, QuickTime, etc.)—or target a s
 - macOS 15.0+ (macOS 14.2+ Core Audio Process Tap API)
 - Xcode Command Line Tools (`xcode-select --install`)
 
+## Download and Install
+
+To install a released build, you don't need to build the app yourself:
+
+1. Go to the [Caepo Releases page](https://github.com/joshayala/Caepo/releases/latest).
+2. Download the `.zip` file for your Mac from the latest release.
+3. Open the downloaded zip file to extract `Caepo.app`.
+4. Move `Caepo.app` to your Applications folder, then open it.
+
+On first activation, allow **System Audio Recording** when macOS asks. You can manage this permission in `System Settings → Privacy & Security → Screen & System Audio Recording`.
+
 ## Build & Run
 
 ```bash
@@ -37,8 +48,6 @@ chmod +x scripts/build_app.sh
 # Launch
 open dist/Caepo.app
 ```
-
-On first activation, macOS will ask for **System Audio Recording** permission (`System Settings → Privacy & Security → Screen & System Audio Recording`).
 
 ## DSP Benchmark CLI
 
